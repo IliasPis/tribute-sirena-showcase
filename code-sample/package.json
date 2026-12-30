@@ -1,0 +1,22 @@
+{
+  "name": "restaurant-website-parts",
+  "version": "1.0.0",
+  "description": "3D scenes that never get in the way, a menu search for two languages and a booking that arrives exactly once. A code sample with invented data.",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "biome ci .",
+    "types": "tsc",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "demo": "node demo/main.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "^24.0.0",
+    "typescript": "^7.1.2"
+  }
+}
